@@ -1,0 +1,30 @@
+{
+  "name": "JSON Browser Extension",
+  "version": "1.0.0",
+  "features": [
+    "Auto-detect JSON files",
+    "Collapsible tree view",
+    "Syntax highlighting"
+  ],
+  "config": {
+    "theme": "dark",
+    "collapsed": true,
+    "settings": {
+      "indentSize": 2,
+      "showLineNumbers": false
+    }
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "active": false
+    }
+  ],
+  "metadata": null
+}
